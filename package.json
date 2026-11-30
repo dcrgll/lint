@@ -38,8 +38,8 @@
     "access": "public"
   },
   "dependencies": {
-    "@biomejs/biome": "2.6.4",
-    "ultracite": "8.1.0"
+    "@biomejs/biome": "2.6.9",
+    "ultracite": "8.3.1"
   },
   "devDependencies": {
     "@commitlint/cli": "21.2.4",
@@ -48,7 +48,7 @@
     "commitizen": "4.3.2",
     "cz-git": "1.14.0",
     "husky": "9.1.7",
-    "release-it": "21.1.2"
+    "release-it": "21.1.3"
   },
   "config": {
     "commitizen": {
